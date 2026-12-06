@@ -21,14 +21,14 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | --- | --- | --- | --- |
 | [Alex The Rambler!](https://youtube.com/@alextherambler) | 2.1k | 431k | 197M |
 | [Angory Tom](https://youtube.com/@angorytom) | 3.9k | 265k | 200M |
-| [Bekkiboom](https://youtube.com/@bekkibooom) | 111 | 3.3k | 58k |
+| [Bekkiboom](https://youtube.com/@bekkibooom) | 112 | 3.3k | 58k |
 | [Conquest!](https://youtube.com/@conquest) | 136 | 57k | 3.0M |
 | [Ben (Yogscast)](https://youtube.com/@benyogscast6594) | 0 | 5.6k | 0 |
 | [YOGSCAST Best Bits](https://youtube.com/@yogscastbestbits) | 753 | 36k | 18M |
 | [boba](https://youtube.com/@boba69) | 1.9k | 32k | 6.2M |
 | [Bokoen1](https://youtube.com/@bokoen1) | 1.3k | 392k | 462M |
 | [Bouphe](https://youtube.com/@bouphe) | 22 | 28k | 342k |
-| [brionykay](https://youtube.com/@brionykay_) | 312 | 7.0k | 1.2M |
+| [brionykay](https://youtube.com/@brionykay_) | 313 | 7.0k | 1.2M |
 | [CraigMeUp](https://youtube.com/@craigmeup) | 36 | 2.7k | 225k |
 | [Daltos](https://youtube.com/@daltos) | 41 | 2.3k | 58k |
 | [Drakon Astron](https://youtube.com/@drakonastron) | 1.2k | 51k | 69M |
@@ -74,7 +74,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [Vadact](https://youtube.com/@vadact) | 2.2k | 1.4M | 347M |
 | [Wilsonator](https://youtube.com/@wilsonator) | 627 | 540k | 68M |
 | [xenophyte](https://youtube.com/@xenophyte) | 412 | 50k | 28M |
-| [sarah](https://youtube.com/@yogtok) | 26 | 7.6k | 744k |
+| [sarah](https://youtube.com/@yogtok) | 26 | 7.6k | 745k |
 | [YOGSCAST Zoey](https://youtube.com/@zoey) | 321 | 363k | 27M |
 | [YOGSCAST Zylus](https://youtube.com/@zylus) | 88 | 84k | 1.5M |
 
@@ -84,7 +84,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | --- | --- | --- | --- |
 | [Civilization](https://youtube.com/@yogsciv) | 1.5k | 274k | 119M |
 | [Battle Report - Games Night](https://youtube.com/@gamesnight) | 782 | 268k | 58M |
-| [GSPuuuv](https://youtube.com/@gspuuuv) | 28 | 25k | 783k |
+| [GSPuuuv](https://youtube.com/@gspuuuv) | 28 | 25k | 789k |
 | [High Rollers DnD](https://youtube.com/@highrollersdnd) | 667 | 216k | 61M |
 | [Lewis and Ben Save the World](https://youtube.com/@lewisandben) | 531 | 68k | 17M |
 | [Mystery Quest](https://youtube.com/@mystery_quest) | 327 | 107k | 18M |
@@ -99,8 +99,8 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [The Hat Chat Podcast](https://youtube.com/@hatchat) | 241 | 36k | 3.7M |
 | [Triforce!](https://youtube.com/@yogpod) | 581 | 142k | 40M |
 | [Vidiots](https://youtube.com/@vidiotsofficial) | 542 | 40k | 9.2M |
-| [Ye Olde Movie Podcast - YOMP](https://youtube.com/@yompcast) | 93 | 3.2k | 175k |
-| [Zero Degrees Podcast](https://youtube.com/@zerodegreespodcast) | 147 | 5.6k | 470k |
+| [Ye Olde Movie Podcast - YOMP](https://youtube.com/@yompcast) | 93 | 3.2k | 176k |
+| [Zero Degrees Podcast](https://youtube.com/@zerodegreespodcast) | 147 | 5.6k | 471k |
 
 #### Highlights / Clips / Compilations
 
@@ -123,9 +123,9 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [Richard Cox](https://youtube.com/@richardcox0) | 2 | 268 | 309k |
 | [Ali Sleiman](https://youtube.com/@somerandim7280) | 5 | 48 | 42k |
 | [Some Yognaut on the Internet](https://youtube.com/@someyognautontheinternet3680) | 105 | 11k | 6.0M |
-| [Trottclate Rain (Fannotation)](https://youtube.com/@trottclaterain4996) | 4 | 481 | 301k |
+| [Trottclate Rain (Fannotation)](https://youtube.com/@trottclaterain4996) | 4 | 480 | 301k |
 | [Trotts Bulge](https://youtube.com/@trottsbulge2726) | 4 | 14 | 28k |
-| [Xhenix](https://youtube.com/@xhenix) | 253 | 14k | 9.9M |
+| [Xhenix](https://youtube.com/@xhenix) | 254 | 14k | 9.9M |
 | [YogPOG](https://youtube.com/@yogpog) | 215 | 7.2k | 5.8M |
 | [Yogs Clips](https://youtube.com/@yogsclips) | 1.3k | 19k | 13M |
 
@@ -142,7 +142,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [RosieMaybe](https://youtube.com/@rosiemaybe) | 60 | 2.1k | 324k |
 | [Rukart Bert](https://youtube.com/@rukartbert) | 132 | 102k | 32M |
 | [Scott Stutzman](https://youtube.com/@scottstutzmanlagoon) | 349 | 940 | 333k |
-| [Shononoki](https://youtube.com/@shononoki) | 12 | 843 | 139k |
+| [Shononoki](https://youtube.com/@shononoki) | 12 | 842 | 139k |
 | [The Occasional Clabon](https://youtube.com/@theoccasionalclabon) | 50 | 11k | 4.4M |
 | [Sofa's Edits](https://youtube.com/@thesofabearking) | 28 | 778 | 1.9M |
 | [TheMultiMechs](https://youtube.com/@themultimechs) | 132 | 2.6k | 723k |
