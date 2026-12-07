@@ -19,37 +19,37 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [Alex The Rambler!](https://youtube.com/@alextherambler) | 2.1k | 431k | 197M |
+| [Alex The Rambler!](https://youtube.com/@alextherambler) | 2.1k | 430k | 197M |
 | [Angory Tom](https://youtube.com/@angorytom) | 3.9k | 265k | 200M |
-| [Bekkiboom](https://youtube.com/@bekkibooom) | 112 | 3.3k | 58k |
+| [Bekkiboom](https://youtube.com/@bekkibooom) | 114 | 3.3k | 58k |
 | [Conquest!](https://youtube.com/@conquest) | 136 | 57k | 3.0M |
 | [Ben (Yogscast)](https://youtube.com/@benyogscast6594) | 0 | 5.6k | 0 |
 | [YOGSCAST Best Bits](https://youtube.com/@yogscastbestbits) | 753 | 36k | 18M |
 | [boba](https://youtube.com/@boba69) | 1.9k | 32k | 6.2M |
 | [Bokoen1](https://youtube.com/@bokoen1) | 1.3k | 392k | 462M |
-| [Bouphe](https://youtube.com/@bouphe) | 22 | 28k | 342k |
-| [brionykay](https://youtube.com/@brionykay_) | 313 | 7.0k | 1.2M |
+| [Bouphe](https://youtube.com/@bouphe) | 22 | 28k | 343k |
+| [brionykay](https://youtube.com/@brionykay_) | 314 | 7.0k | 1.2M |
 | [CraigMeUp](https://youtube.com/@craigmeup) | 36 | 2.7k | 225k |
 | [Daltos](https://youtube.com/@daltos) | 41 | 2.3k | 58k |
-| [Drakon Astron](https://youtube.com/@drakonastron) | 1.2k | 51k | 69M |
+| [Drakon Astron](https://youtube.com/@drakonastron) | 1.2k | 51k | 70M |
 | [Duncan](https://youtube.com/@duncan) | 5.7k | 1.7M | 808M |
 | [Geestargames](https://youtube.com/@geestargames) | 365 | 4.3k | 1.1M |
 | [Hrry](https://youtube.com/@hrrybrry) | 3 | 12k | 5.9k |
-| [Hat Films](https://youtube.com/@hatfilms) | 6.0k | 846k | 584M |
+| [Hat Films](https://youtube.com/@hatfilms) | 6.1k | 846k | 584M |
 | [Hat Films Live](https://youtube.com/@hatfilmslive) | 134 | 6.6k | 60k |
 | [Hat Gaming](https://youtube.com/@hatfilmsgaming) | 1.1k | 136k | 45M |
 | [Honeydew Live](https://youtube.com/@honeydewlive) | 600 | 30k | 1.2M |
 | [InTheLittleWood](https://youtube.com/@inthelittlewood) | 4.1k | 2.5M | 684M |
-| [InTheLittleWood aka Martyn](https://youtube.com/@martyn) | 1.3k | 294k | 46M |
+| [InTheLittleWood aka Martyn](https://youtube.com/@martyn) | 1.3k | 295k | 46M |
 | [InTheLittleWood VODS](https://youtube.com/@inthelittlewoodlive) | 474 | 36k | 2.8M |
 | [InTheLittleWood Shorts](https://youtube.com/@inthelittleshorts) | 143 | 44k | 15M |
-| [iSorrowproductions](https://youtube.com/@isorrowproductions) | 1.2k | 859k | 558M |
+| [iSorrowproductions](https://youtube.com/@isorrowproductions) | 1.2k | 859k | 559M |
 | [iSorrow](https://youtube.com/@ispuv) | 69 | 115k | 14M |
 | [ISP](https://youtube.com/@isp) | 137 | 329k | 43M |
 | [Joe Hickson](https://youtube.com/@joehickson) | 198 | 19k | 1.8M |
 | [YOGSCAST Kim](https://youtube.com/@yogscastkim) | 1.8k | 578k | 167M |
 | [Kirsty](https://youtube.com/@kirstyyt) | 350 | 2.4k | 76k |
-| [Lolipopgi](https://youtube.com/@lolipopgi) | 805 | 13k | 6.8M |
+| [Lolipopgi](https://youtube.com/@lolipopgi) | 808 | 13k | 6.9M |
 | [Lydia - SquidGame](https://youtube.com/@squidgame) | 166 | 29k | 897k |
 | [More Joe Hickson](https://youtube.com/@morehickson) | 327 | 2.1k | 510k |
 | [Mousie](https://youtube.com/@mousie) | 2.2k | 182k | 54M |
@@ -84,8 +84,8 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | --- | --- | --- | --- |
 | [Civilization](https://youtube.com/@yogsciv) | 1.5k | 274k | 119M |
 | [Battle Report - Games Night](https://youtube.com/@gamesnight) | 782 | 268k | 58M |
-| [GSPuuuv](https://youtube.com/@gspuuuv) | 28 | 25k | 789k |
-| [High Rollers DnD](https://youtube.com/@highrollersdnd) | 667 | 216k | 61M |
+| [GSPuuuv](https://youtube.com/@gspuuuv) | 28 | 25k | 793k |
+| [High Rollers DnD](https://youtube.com/@highrollersdnd) | 668 | 216k | 61M |
 | [Lewis and Ben Save the World](https://youtube.com/@lewisandben) | 531 | 68k | 17M |
 | [Mystery Quest](https://youtube.com/@mystery_quest) | 327 | 107k | 18M |
 | [Team Double Dragon](https://youtube.com/@doubledragon) | 756 | 239k | 66M |
@@ -106,19 +106,19 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [3kilgaming](https://youtube.com/@3kilgaming) | 23 | 543 | 721k |
+| [3kilgaming](https://youtube.com/@3kilgaming) | 23 | 543 | 722k |
 | [ARGhostie](https://youtube.com/@arghostie) | 20 | 468 | 314k |
 | [crumbs](https://youtube.com/@crumbs8) | 685 | 1.9k | 622k |
 | [Content Archive](https://youtube.com/@neeshy) | 406 | 5.6k | 4.8M |
 | [edgar alan chode](https://youtube.com/@edgaralanchode) | 13 | 376 | 69k |
 | [Harley Sonder](https://youtube.com/@harleysonder4341) | 40 | 4.7k | 803k |
 | [jomeo](https://youtube.com/@jomeo) | 61 | 2.0k | 1.3M |
-| [jslewis](https://youtube.com/@jslewis) | 33 | 2.2k | 479k |
+| [jslewis](https://youtube.com/@jslewis) | 33 | 2.2k | 480k |
 | [katherine](https://youtube.com/@specialk137) | 8 | 684 | 1.3M |
-| [Kalakakku](https://youtube.com/@kalakakku_) | 69 | 3.2k | 891k |
+| [Kalakakku](https://youtube.com/@kalakakku_) | 69 | 3.2k | 892k |
 | [Lewiiiiiiiis](https://youtube.com/@lewiiiiiiiis) | 1 | 31 | 23k |
 | [Not Hat Films](https://youtube.com/@nothatfilms) | 90 | 4.6k | 1.8M |
-| [OscarFoxtrot](https://youtube.com/@oscarfoxtrot2657) | 363 | 116 | 342k |
+| [OscarFoxtrot](https://youtube.com/@oscarfoxtrot2657) | 363 | 117 | 343k |
 | [Retcina](https://youtube.com/@thegrimur) | 50 | 3.0k | 6.3M |
 | [Richard Cox](https://youtube.com/@richardcox0) | 2 | 268 | 309k |
 | [Ali Sleiman](https://youtube.com/@somerandim7280) | 5 | 48 | 42k |
@@ -142,7 +142,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [RosieMaybe](https://youtube.com/@rosiemaybe) | 60 | 2.1k | 324k |
 | [Rukart Bert](https://youtube.com/@rukartbert) | 132 | 102k | 32M |
 | [Scott Stutzman](https://youtube.com/@scottstutzmanlagoon) | 349 | 940 | 333k |
-| [Shononoki](https://youtube.com/@shononoki) | 12 | 842 | 139k |
+| [Shononoki](https://youtube.com/@shononoki) | 12 | 843 | 139k |
 | [The Occasional Clabon](https://youtube.com/@theoccasionalclabon) | 50 | 11k | 4.4M |
 | [Sofa's Edits](https://youtube.com/@thesofabearking) | 28 | 778 | 1.9M |
 | [TheMultiMechs](https://youtube.com/@themultimechs) | 132 | 2.6k | 723k |
