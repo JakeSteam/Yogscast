@@ -20,7 +20,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
 | [Alex The Rambler!](https://youtube.com/@alextherambler) | 2.1k | 430k | 197M |
-| [Angory Tom](https://youtube.com/@angorytom) | 3.9k | 265k | 200M |
+| [Angory Tom](https://youtube.com/@angorytom) | 4.0k | 265k | 200M |
 | [Bekkiboom](https://youtube.com/@bekkibooom) | 118 | 3.3k | 59k |
 | [Conquest!](https://youtube.com/@conquest) | 136 | 57k | 3.0M |
 | [Ben (Yogscast)](https://youtube.com/@benyogscast6594) | 0 | 5.6k | 0 |
@@ -28,7 +28,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [boba](https://youtube.com/@boba69) | 1.9k | 32k | 6.2M |
 | [Bokoen1](https://youtube.com/@bokoen1) | 1.3k | 392k | 463M |
 | [Bouphe](https://youtube.com/@bouphe) | 22 | 28k | 343k |
-| [brionykay](https://youtube.com/@brionykay_) | 320 | 7.1k | 1.2M |
+| [brionykay](https://youtube.com/@brionykay_) | 321 | 7.1k | 1.2M |
 | [CraigMeUp](https://youtube.com/@craigmeup) | 36 | 2.7k | 225k |
 | [Daltos](https://youtube.com/@daltos) | 41 | 2.3k | 58k |
 | [Drakon Astron](https://youtube.com/@drakonastron) | 1.2k | 51k | 70M |
@@ -48,7 +48,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [ISP](https://youtube.com/@isp) | 137 | 329k | 43M |
 | [Joe Hickson](https://youtube.com/@joehickson) | 198 | 19k | 1.8M |
 | [YOGSCAST Kim](https://youtube.com/@yogscastkim) | 1.8k | 578k | 167M |
-| [Kirsty](https://youtube.com/@kirstyyt) | 353 | 2.5k | 76k |
+| [Kirsty](https://youtube.com/@kirstyyt) | 354 | 2.5k | 76k |
 | [Lolipopgi](https://youtube.com/@lolipopgi) | 811 | 13k | 6.9M |
 | [Lydia - SquidGame](https://youtube.com/@squidgame) | 166 | 29k | 898k |
 | [More Joe Hickson](https://youtube.com/@morehickson) | 327 | 2.1k | 510k |
@@ -71,7 +71,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [Simon Lane](https://youtube.com/@simonlaneddhm) | 0 | 7.1k | 0 |
 | [Tabletop Weekly Archive](https://youtube.com/@sherlockhulmes) | 26 | 91k | 6.8M |
 | [Tom Bates](https://youtube.com/@tombates) | 155 | 791k | 262M |
-| [Vadact](https://youtube.com/@vadact) | 2.2k | 1.4M | 348M |
+| [Vadact](https://youtube.com/@vadact) | 2.2k | 1.4M | 349M |
 | [Wilsonator](https://youtube.com/@wilsonator) | 627 | 540k | 68M |
 | [xenophyte](https://youtube.com/@xenophyte) | 412 | 50k | 28M |
 | [sarah](https://youtube.com/@yogtok) | 27 | 7.6k | 748k |
@@ -84,7 +84,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | --- | --- | --- | --- |
 | [Civilization](https://youtube.com/@yogsciv) | 1.5k | 274k | 119M |
 | [Battle Report - Games Night](https://youtube.com/@gamesnight) | 785 | 268k | 59M |
-| [GSPuuuv](https://youtube.com/@gspuuuv) | 28 | 25k | 802k |
+| [GSPuuuv](https://youtube.com/@gspuuuv) | 28 | 25k | 803k |
 | [High Rollers DnD](https://youtube.com/@highrollersdnd) | 668 | 216k | 61M |
 | [Lewis and Ben Save the World](https://youtube.com/@lewisandben) | 531 | 68k | 17M |
 | [Mystery Quest](https://youtube.com/@mystery_quest) | 331 | 107k | 18M |
@@ -139,13 +139,13 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [Frenk](https://youtube.com/@thefrenkenator) | 8 | 408 | 45k |
 | [LeadAndPaper](https://youtube.com/@leadandpaper) | 19 | 19k | 3.8M |
 | [Madcat Productions](https://youtube.com/@caturdaycartoons) | 64 | 912 | 370k |
-| [RosieMaybe](https://youtube.com/@rosiemaybe) | 60 | 2.1k | 324k |
+| [RosieMaybe](https://youtube.com/@rosiemaybe) | 60 | 2.1k | 325k |
 | [Rukart Bert](https://youtube.com/@rukartbert) | 132 | 102k | 32M |
 | [Scott Stutzman](https://youtube.com/@scottstutzmanlagoon) | 349 | 940 | 333k |
 | [Shononoki](https://youtube.com/@shononoki) | 12 | 844 | 139k |
 | [The Occasional Clabon](https://youtube.com/@theoccasionalclabon) | 50 | 11k | 4.4M |
-| [Sofa's Edits](https://youtube.com/@thesofabearking) | 28 | 778 | 1.9M |
-| [TheMultiMechs](https://youtube.com/@themultimechs) | 132 | 2.6k | 723k |
+| [Sofa's Edits](https://youtube.com/@thesofabearking) | 28 | 777 | 1.9M |
+| [TheMultiMechs](https://youtube.com/@themultimechs) | 132 | 2.6k | 724k |
 | [TheVecnaThe](https://youtube.com/@thevecnathe8376) | 0 | 51 | 0 |
 | [Toasted Tomatoes](https://youtube.com/@toastedtomatoes) | 60 | 3.8k | 1.5M |
 | [Traxinox](https://youtube.com/@traxinox) | 2 | 3.0k | 1.1M |
