@@ -11,7 +11,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
 | [The Yogscast](https://youtube.com/@yogscast) | 7.9k | 7.1M | 4.8B |
-| [Yogscast Games](https://youtube.com/@yogscastgames) | 436 | 4.1k | 1.5M |
+| [Yogscast Games](https://youtube.com/@yogscastgames) | 437 | 4.1k | 1.5M |
 | [Yogscast Shorts](https://youtube.com/@yogscastshorts) | 161 | 12k | 2.2M |
 | [Yogscast Live](https://youtube.com/@yogslive) | 4.6k | 245k | 116M |
 
@@ -21,15 +21,15 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | --- | --- | --- | --- |
 | [Alex The Rambler!](https://youtube.com/@alextherambler) | 2.1k | 430k | 197M |
 | [Angory Tom](https://youtube.com/@angorytom) | 4.0k | 265k | 200M |
-| [Bekkiboom](https://youtube.com/@bekkibooom) | 118 | 3.3k | 59k |
+| [Bekkiboom](https://youtube.com/@bekkibooom) | 119 | 3.3k | 59k |
 | [Conquest!](https://youtube.com/@conquest) | 136 | 57k | 3.0M |
 | [Ben (Yogscast)](https://youtube.com/@benyogscast6594) | 0 | 5.6k | 0 |
 | [YOGSCAST Best Bits](https://youtube.com/@yogscastbestbits) | 753 | 36k | 18M |
 | [boba](https://youtube.com/@boba69) | 1.9k | 32k | 6.2M |
-| [Bokoen1](https://youtube.com/@bokoen1) | 1.3k | 392k | 463M |
+| [Bokoen1](https://youtube.com/@bokoen1) | 1.3k | 392k | 464M |
 | [Bouphe](https://youtube.com/@bouphe) | 22 | 28k | 343k |
-| [brionykay](https://youtube.com/@brionykay_) | 321 | 7.1k | 1.2M |
-| [CraigMeUp](https://youtube.com/@craigmeup) | 36 | 2.7k | 225k |
+| [brionykay](https://youtube.com/@brionykay_) | 322 | 7.1k | 1.2M |
+| [CraigMeUp](https://youtube.com/@craigmeup) | 36 | 2.7k | 226k |
 | [Daltos](https://youtube.com/@daltos) | 41 | 2.3k | 58k |
 | [Drakon Astron](https://youtube.com/@drakonastron) | 1.2k | 51k | 70M |
 | [Duncan](https://youtube.com/@duncan) | 5.7k | 1.7M | 809M |
@@ -43,13 +43,13 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [InTheLittleWood aka Martyn](https://youtube.com/@martyn) | 1.3k | 295k | 46M |
 | [InTheLittleWood VODS](https://youtube.com/@inthelittlewoodlive) | 474 | 36k | 2.8M |
 | [InTheLittleWood Shorts](https://youtube.com/@inthelittleshorts) | 143 | 44k | 15M |
-| [iSorrowproductions](https://youtube.com/@isorrowproductions) | 1.2k | 859k | 559M |
+| [iSorrowproductions](https://youtube.com/@isorrowproductions) | 1.2k | 859k | 560M |
 | [iSorrow](https://youtube.com/@ispuv) | 70 | 115k | 14M |
 | [ISP](https://youtube.com/@isp) | 137 | 329k | 43M |
 | [Joe Hickson](https://youtube.com/@joehickson) | 198 | 19k | 1.8M |
 | [YOGSCAST Kim](https://youtube.com/@yogscastkim) | 1.8k | 578k | 167M |
 | [Kirsty](https://youtube.com/@kirstyyt) | 354 | 2.5k | 76k |
-| [Lolipopgi](https://youtube.com/@lolipopgi) | 811 | 13k | 6.9M |
+| [Lolipopgi](https://youtube.com/@lolipopgi) | 812 | 13k | 6.9M |
 | [Lydia - SquidGame](https://youtube.com/@squidgame) | 166 | 29k | 898k |
 | [More Joe Hickson](https://youtube.com/@morehickson) | 327 | 2.1k | 510k |
 | [Mousie](https://youtube.com/@mousie) | 2.2k | 182k | 54M |
@@ -63,9 +63,9 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [Rimmy Downunder](https://youtube.com/@rimmydownunder) | 1.5k | 584k | 240M |
 | [Rythian](https://youtube.com/@rythian) | 2.7k | 571k | 115M |
 | [Rythian II](https://youtube.com/@dxphoenix) | 72 | 1.5k | 331k |
-| [shadowatnoon](https://youtube.com/@shadowatnoon) | 277 | 925 | 37k |
-| [Mara Holmes](https://youtube.com/@maraholmesdm) | 20 | 52k | 3.1M |
-| [Sips](https://youtube.com/@sips) | 3.7k | 1.7M | 741M |
+| [shadowatnoon](https://youtube.com/@shadowatnoon) | 277 | 926 | 37k |
+| [Mara Holmes](https://youtube.com/@maraholmesdm) | 20 | 52k | 3.2M |
+| [Sips](https://youtube.com/@sips) | 3.7k | 1.7M | 742M |
 | [Sips - Live!](https://youtube.com/@sipslive) | 5.3k | 211k | 115M |
 | [The Spiffing Brit](https://youtube.com/@thespiffingbrit) | 824 | 4.5M | 1.2B |
 | [Simon Lane](https://youtube.com/@simonlaneddhm) | 0 | 7.1k | 0 |
@@ -84,13 +84,13 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | --- | --- | --- | --- |
 | [Civilization](https://youtube.com/@yogsciv) | 1.5k | 274k | 119M |
 | [Battle Report - Games Night](https://youtube.com/@gamesnight) | 785 | 268k | 59M |
-| [GSPuuuv](https://youtube.com/@gspuuuv) | 28 | 25k | 803k |
+| [GSPuuuv](https://youtube.com/@gspuuuv) | 28 | 25k | 805k |
 | [High Rollers DnD](https://youtube.com/@highrollersdnd) | 668 | 216k | 61M |
 | [Lewis and Ben Save the World](https://youtube.com/@lewisandben) | 531 | 68k | 17M |
 | [Mystery Quest](https://youtube.com/@mystery_quest) | 331 | 107k | 18M |
 | [Team Double Dragon](https://youtube.com/@doubledragon) | 756 | 239k | 66M |
 | [Today I Played](https://youtube.com/@tip_) | 118 | 41k | 2.6M |
-| [Tom dynamic-channel-data Ben](https://youtube.com/@tomben8737) | 12 | 18k | 681k |
+| [Tom dynamic-channel-data Ben](https://youtube.com/@tomben8737) | 12 | 18k | 682k |
 
 #### Podcasts
 
@@ -111,21 +111,21 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [crumbs](https://youtube.com/@crumbs8) | 685 | 1.9k | 622k |
 | [Content Archive](https://youtube.com/@neeshy) | 406 | 5.5k | 4.8M |
 | [edgar alan chode](https://youtube.com/@edgaralanchode) | 13 | 376 | 69k |
-| [Harley Sonder](https://youtube.com/@harleysonder4341) | 40 | 4.7k | 804k |
+| [Harley Sonder](https://youtube.com/@harleysonder4341) | 40 | 4.7k | 805k |
 | [jomeo](https://youtube.com/@jomeo) | 61 | 2.0k | 1.3M |
 | [jslewis](https://youtube.com/@jslewis) | 33 | 2.2k | 481k |
 | [katherine](https://youtube.com/@specialk137) | 8 | 684 | 1.3M |
 | [Kalakakku](https://youtube.com/@kalakakku_) | 69 | 3.2k | 893k |
 | [Lewiiiiiiiis](https://youtube.com/@lewiiiiiiiis) | 1 | 31 | 23k |
 | [Not Hat Films](https://youtube.com/@nothatfilms) | 90 | 4.6k | 1.8M |
-| [OscarFoxtrot](https://youtube.com/@oscarfoxtrot2657) | 363 | 117 | 344k |
+| [OscarFoxtrot](https://youtube.com/@oscarfoxtrot2657) | 363 | 117 | 345k |
 | [Retcina](https://youtube.com/@thegrimur) | 50 | 3.0k | 6.3M |
 | [Richard Cox](https://youtube.com/@richardcox0) | 2 | 268 | 309k |
 | [Ali Sleiman](https://youtube.com/@somerandim7280) | 5 | 48 | 42k |
 | [Some Yognaut on the Internet](https://youtube.com/@someyognautontheinternet3680) | 105 | 11k | 6.0M |
 | [Trottclate Rain (Fannotation)](https://youtube.com/@trottclaterain4996) | 4 | 480 | 301k |
 | [Trotts Bulge](https://youtube.com/@trottsbulge2726) | 4 | 14 | 29k |
-| [Xhenix](https://youtube.com/@xhenix) | 257 | 14k | 9.9M |
+| [Xhenix](https://youtube.com/@xhenix) | 257 | 14k | 10M |
 | [YogPOG](https://youtube.com/@yogpog) | 215 | 7.2k | 5.8M |
 | [Yogs Clips](https://youtube.com/@yogsclips) | 1.3k | 19k | 13M |
 
