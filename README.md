@@ -28,7 +28,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [boba](https://youtube.com/@boba69) | 1.9k | 32k | 6.2M |
 | [Bokoen1](https://youtube.com/@bokoen1) | 1.3k | 392k | 464M |
 | [Bouphe](https://youtube.com/@bouphe) | 22 | 28k | 344k |
-| [brionykay](https://youtube.com/@brionykay_) | 323 | 7.1k | 1.2M |
+| [brionykay](https://youtube.com/@brionykay_) | 324 | 7.1k | 1.2M |
 | [CraigMeUp](https://youtube.com/@craigmeup) | 36 | 2.7k | 226k |
 | [Daltos](https://youtube.com/@daltos) | 41 | 2.3k | 58k |
 | [Drakon Astron](https://youtube.com/@drakonastron) | 1.2k | 51k | 70M |
@@ -71,7 +71,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [Simon Lane](https://youtube.com/@simonlaneddhm) | 0 | 7.1k | 0 |
 | [Tabletop Weekly Archive](https://youtube.com/@sherlockhulmes) | 26 | 91k | 6.8M |
 | [Tom Bates](https://youtube.com/@tombates) | 155 | 791k | 262M |
-| [Vadact](https://youtube.com/@vadact) | 2.2k | 1.4M | 349M |
+| [Vadact](https://youtube.com/@vadact) | 2.2k | 1.4M | 350M |
 | [Wilsonator](https://youtube.com/@wilsonator) | 627 | 540k | 68M |
 | [xenophyte](https://youtube.com/@xenophyte) | 412 | 50k | 28M |
 | [sarah](https://youtube.com/@yogtok) | 27 | 7.6k | 749k |
@@ -96,11 +96,11 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [The Hat Chat Podcast](https://youtube.com/@hatchat) | 241 | 36k | 3.7M |
+| [The Hat Chat Podcast](https://youtube.com/@hatchat) | 242 | 36k | 3.7M |
 | [Triforce!](https://youtube.com/@yogpod) | 583 | 142k | 40M |
 | [Vidiots](https://youtube.com/@vidiotsofficial) | 542 | 40k | 9.2M |
-| [Ye Olde Movie Podcast - YOMP](https://youtube.com/@yompcast) | 93 | 3.2k | 176k |
-| [Zero Degrees Podcast](https://youtube.com/@zerodegreespodcast) | 147 | 5.6k | 471k |
+| [Ye Olde Movie Podcast - YOMP](https://youtube.com/@yompcast) | 93 | 3.2k | 177k |
+| [Zero Degrees Podcast](https://youtube.com/@zerodegreespodcast) | 147 | 5.6k | 472k |
 
 #### Highlights / Clips / Compilations
 
