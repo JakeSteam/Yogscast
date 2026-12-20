@@ -21,14 +21,14 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | --- | --- | --- | --- |
 | [Alex The Rambler!](https://youtube.com/@alextherambler) | 2.1k | 430k | 197M |
 | [Angory Tom](https://youtube.com/@angorytom) | 4.0k | 265k | 201M |
-| [Bekkiboom](https://youtube.com/@bekkibooom) | 123 | 3.3k | 59k |
+| [Bekkiboom](https://youtube.com/@bekkibooom) | 124 | 3.3k | 59k |
 | [Conquest!](https://youtube.com/@conquest) | 136 | 57k | 3.0M |
 | [Ben (Yogscast)](https://youtube.com/@benyogscast6594) | 0 | 5.6k | 0 |
 | [YOGSCAST Best Bits](https://youtube.com/@yogscastbestbits) | 753 | 36k | 18M |
 | [boba](https://youtube.com/@boba69) | 1.9k | 32k | 6.3M |
 | [Bokoen1](https://youtube.com/@bokoen1) | 1.3k | 392k | 465M |
 | [Bouphe](https://youtube.com/@bouphe) | 22 | 28k | 344k |
-| [brionykay](https://youtube.com/@brionykay_) | 326 | 7.1k | 1.2M |
+| [brionykay](https://youtube.com/@brionykay_) | 327 | 7.1k | 1.2M |
 | [CraigMeUp](https://youtube.com/@craigmeup) | 36 | 2.7k | 226k |
 | [Daltos](https://youtube.com/@daltos) | 41 | 2.3k | 58k |
 | [Drakon Astron](https://youtube.com/@drakonastron) | 1.2k | 51k | 70M |
@@ -50,7 +50,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [YOGSCAST Kim](https://youtube.com/@yogscastkim) | 1.8k | 578k | 167M |
 | [Kirsty](https://youtube.com/@kirstyyt) | 356 | 2.5k | 77k |
 | [Lolipopgi](https://youtube.com/@lolipopgi) | 813 | 13k | 6.9M |
-| [Lydia - SquidGame](https://youtube.com/@squidgame) | 166 | 29k | 898k |
+| [Lydia - SquidGame](https://youtube.com/@squidgame) | 166 | 28k | 898k |
 | [More Joe Hickson](https://youtube.com/@morehickson) | 327 | 2.1k | 510k |
 | [Mousie](https://youtube.com/@mousie) | 2.2k | 181k | 54M |
 | [HelloFromMousie](https://youtube.com/@hellofrommousie6376) | 17 | 1.4k | 17k |
@@ -60,13 +60,13 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [Pedguin](https://youtube.com/@pedguin) | 2.3k | 379k | 178M |
 | [Pyrion Flax](https://youtube.com/@pyrionflax) | 610 | 166k | 27M |
 | [Ravs_](https://youtube.com/@ravs_) | 553 | 21k | 1.9M |
-| [Rimmy Downunder](https://youtube.com/@rimmydownunder) | 1.5k | 584k | 240M |
+| [Rimmy Downunder](https://youtube.com/@rimmydownunder) | 1.5k | 585k | 240M |
 | [Rythian](https://youtube.com/@rythian) | 2.7k | 571k | 115M |
 | [Rythian II](https://youtube.com/@dxphoenix) | 72 | 1.5k | 331k |
 | [shadowatnoon](https://youtube.com/@shadowatnoon) | 277 | 929 | 37k |
 | [Mara Holmes](https://youtube.com/@maraholmesdm) | 20 | 52k | 3.2M |
 | [Sips](https://youtube.com/@sips) | 3.7k | 1.7M | 742M |
-| [Sips - Live!](https://youtube.com/@sipslive) | 5.3k | 211k | 115M |
+| [Sips - Live!](https://youtube.com/@sipslive) | 5.3k | 211k | 116M |
 | [The Spiffing Brit](https://youtube.com/@thespiffingbrit) | 825 | 4.5M | 1.2B |
 | [Simon Lane](https://youtube.com/@simonlaneddhm) | 0 | 7.1k | 0 |
 | [Tabletop Weekly Archive](https://youtube.com/@sherlockhulmes) | 26 | 91k | 6.8M |
@@ -84,7 +84,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | --- | --- | --- | --- |
 | [Civilization](https://youtube.com/@yogsciv) | 1.5k | 274k | 119M |
 | [Battle Report - Games Night](https://youtube.com/@gamesnight) | 787 | 268k | 59M |
-| [GSPuuuv](https://youtube.com/@gspuuuv) | 28 | 25k | 809k |
+| [GSPuuuv](https://youtube.com/@gspuuuv) | 28 | 25k | 810k |
 | [High Rollers DnD](https://youtube.com/@highrollersdnd) | 670 | 216k | 61M |
 | [Lewis and Ben Save the World](https://youtube.com/@lewisandben) | 531 | 68k | 17M |
 | [Mystery Quest](https://youtube.com/@mystery_quest) | 332 | 107k | 18M |
@@ -109,7 +109,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [3kilgaming](https://youtube.com/@3kilgaming) | 23 | 543 | 722k |
 | [ARGhostie](https://youtube.com/@arghostie) | 20 | 467 | 315k |
 | [crumbs](https://youtube.com/@crumbs8) | 685 | 1.9k | 623k |
-| [Content Archive](https://youtube.com/@neeshy) | 406 | 5.5k | 4.8M |
+| [Content Archive](https://youtube.com/@neeshy) | 406 | 5.6k | 4.9M |
 | [edgar alan chode](https://youtube.com/@edgaralanchode) | 13 | 376 | 69k |
 | [Harley Sonder](https://youtube.com/@harleysonder4341) | 40 | 4.7k | 807k |
 | [jomeo](https://youtube.com/@jomeo) | 61 | 2.0k | 1.3M |
