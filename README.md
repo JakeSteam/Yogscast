@@ -21,26 +21,26 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | --- | --- | --- | --- |
 | [Alex The Rambler!](https://youtube.com/@alextherambler) | 2.1k | 430k | 197M |
 | [Angory Tom](https://youtube.com/@angorytom) | 4.0k | 265k | 201M |
-| [Bekkiboom](https://youtube.com/@bekkibooom) | 128 | 3.3k | 60k |
+| [Bekkiboom](https://youtube.com/@bekkibooom) | 129 | 3.3k | 60k |
 | [Conquest!](https://youtube.com/@conquest) | 136 | 57k | 3.0M |
 | [Ben (Yogscast)](https://youtube.com/@benyogscast6594) | 0 | 5.6k | 0 |
 | [YOGSCAST Best Bits](https://youtube.com/@yogscastbestbits) | 753 | 36k | 18M |
 | [boba](https://youtube.com/@boba69) | 1.9k | 32k | 6.3M |
 | [Bokoen1](https://youtube.com/@bokoen1) | 1.3k | 392k | 466M |
 | [Bouphe](https://youtube.com/@bouphe) | 22 | 28k | 344k |
-| [brionykay](https://youtube.com/@brionykay_) | 331 | 7.1k | 1.2M |
+| [brionykay](https://youtube.com/@brionykay_) | 332 | 7.1k | 1.2M |
 | [CraigMeUp](https://youtube.com/@craigmeup) | 36 | 2.7k | 226k |
 | [Daltos](https://youtube.com/@daltos) | 41 | 2.3k | 58k |
 | [Drakon Astron](https://youtube.com/@drakonastron) | 1.2k | 51k | 70M |
 | [Duncan](https://youtube.com/@duncan) | 5.7k | 1.7M | 809M |
 | [Geestargames](https://youtube.com/@geestargames) | 365 | 4.3k | 1.2M |
 | [Hrry](https://youtube.com/@hrrybrry) | 3 | 12k | 5.9k |
-| [Hat Films](https://youtube.com/@hatfilms) | 6.1k | 846k | 585M |
+| [Hat Films](https://youtube.com/@hatfilms) | 6.1k | 847k | 585M |
 | [Hat Films Live](https://youtube.com/@hatfilmslive) | 134 | 6.6k | 60k |
 | [Hat Gaming](https://youtube.com/@hatfilmsgaming) | 1.1k | 136k | 45M |
 | [Honeydew Live](https://youtube.com/@honeydewlive) | 600 | 30k | 1.2M |
 | [InTheLittleWood](https://youtube.com/@inthelittlewood) | 4.1k | 2.5M | 684M |
-| [InTheLittleWood aka Martyn](https://youtube.com/@martyn) | 1.3k | 297k | 47M |
+| [InTheLittleWood aka Martyn](https://youtube.com/@martyn) | 1.3k | 298k | 47M |
 | [InTheLittleWood VODS](https://youtube.com/@inthelittlewoodlive) | 474 | 36k | 2.8M |
 | [InTheLittleWood Shorts](https://youtube.com/@inthelittleshorts) | 143 | 44k | 15M |
 | [iSorrowproductions](https://youtube.com/@isorrowproductions) | 1.2k | 859k | 561M |
@@ -49,7 +49,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [Joe Hickson](https://youtube.com/@joehickson) | 198 | 19k | 1.8M |
 | [YOGSCAST Kim](https://youtube.com/@yogscastkim) | 1.8k | 578k | 167M |
 | [Kirsty](https://youtube.com/@kirstyyt) | 356 | 2.5k | 78k |
-| [Lolipopgi](https://youtube.com/@lolipopgi) | 819 | 13k | 7.0M |
+| [Lolipopgi](https://youtube.com/@lolipopgi) | 821 | 13k | 7.0M |
 | [Lydia - SquidGame](https://youtube.com/@squidgame) | 166 | 28k | 898k |
 | [More Joe Hickson](https://youtube.com/@morehickson) | 327 | 2.1k | 510k |
 | [Mousie](https://youtube.com/@mousie) | 2.2k | 181k | 54M |
@@ -70,7 +70,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [The Spiffing Brit](https://youtube.com/@thespiffingbrit) | 826 | 4.6M | 1.2B |
 | [Simon Lane](https://youtube.com/@simonlaneddhm) | 0 | 7.1k | 0 |
 | [Tabletop Weekly Archive](https://youtube.com/@sherlockhulmes) | 26 | 91k | 6.8M |
-| [Tom Bates](https://youtube.com/@tombates) | 155 | 791k | 262M |
+| [Tom Bates](https://youtube.com/@tombates) | 156 | 791k | 262M |
 | [Vadact](https://youtube.com/@vadact) | 2.2k | 1.4M | 351M |
 | [Wilsonator](https://youtube.com/@wilsonator) | 627 | 540k | 68M |
 | [xenophyte](https://youtube.com/@xenophyte) | 412 | 50k | 28M |
@@ -96,7 +96,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [The Hat Chat Podcast](https://youtube.com/@hatchat) | 243 | 36k | 3.7M |
+| [The Hat Chat Podcast](https://youtube.com/@hatchat) | 244 | 36k | 3.7M |
 | [Triforce!](https://youtube.com/@yogpod) | 584 | 142k | 40M |
 | [Vidiots](https://youtube.com/@vidiotsofficial) | 542 | 40k | 9.2M |
 | [Ye Olde Movie Podcast - YOMP](https://youtube.com/@yompcast) | 94 | 3.2k | 178k |
@@ -141,7 +141,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [Madcat Productions](https://youtube.com/@caturdaycartoons) | 64 | 912 | 370k |
 | [RosieMaybe](https://youtube.com/@rosiemaybe) | 61 | 2.1k | 325k |
 | [Rukart Bert](https://youtube.com/@rukartbert) | 132 | 102k | 32M |
-| [Scott Stutzman](https://youtube.com/@scottstutzmanlagoon) | 349 | 940 | 333k |
+| [Scott Stutzman](https://youtube.com/@scottstutzmanlagoon) | 349 | 940 | 334k |
 | [Shononoki](https://youtube.com/@shononoki) | 12 | 844 | 139k |
 | [The Occasional Clabon](https://youtube.com/@theoccasionalclabon) | 50 | 11k | 4.4M |
 | [Sofa's Edits](https://youtube.com/@thesofabearking) | 28 | 777 | 1.9M |
