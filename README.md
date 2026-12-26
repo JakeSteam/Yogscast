@@ -27,7 +27,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [YOGSCAST Best Bits](https://youtube.com/@yogscastbestbits) | 753 | 36k | 18M |
 | [boba](https://youtube.com/@boba69) | 1.9k | 32k | 6.3M |
 | [Bokoen1](https://youtube.com/@bokoen1) | 1.3k | 392k | 466M |
-| [Bouphe](https://youtube.com/@bouphe) | 22 | 28k | 344k |
+| [Bouphe](https://youtube.com/@bouphe) | 22 | 28k | 345k |
 | [brionykay](https://youtube.com/@brionykay_) | 332 | 7.1k | 1.2M |
 | [CraigMeUp](https://youtube.com/@craigmeup) | 36 | 2.7k | 226k |
 | [Daltos](https://youtube.com/@daltos) | 41 | 2.3k | 58k |
@@ -43,13 +43,13 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [InTheLittleWood aka Martyn](https://youtube.com/@martyn) | 1.3k | 298k | 47M |
 | [InTheLittleWood VODS](https://youtube.com/@inthelittlewoodlive) | 474 | 36k | 2.8M |
 | [InTheLittleWood Shorts](https://youtube.com/@inthelittleshorts) | 143 | 44k | 15M |
-| [iSorrowproductions](https://youtube.com/@isorrowproductions) | 1.2k | 859k | 561M |
+| [iSorrowproductions](https://youtube.com/@isorrowproductions) | 1.2k | 859k | 562M |
 | [iSorrow](https://youtube.com/@ispuv) | 72 | 116k | 14M |
 | [ISP](https://youtube.com/@isp) | 137 | 329k | 43M |
 | [Joe Hickson](https://youtube.com/@joehickson) | 198 | 19k | 1.8M |
 | [YOGSCAST Kim](https://youtube.com/@yogscastkim) | 1.8k | 578k | 167M |
 | [Kirsty](https://youtube.com/@kirstyyt) | 356 | 2.5k | 78k |
-| [Lolipopgi](https://youtube.com/@lolipopgi) | 821 | 13k | 7.0M |
+| [Lolipopgi](https://youtube.com/@lolipopgi) | 822 | 13k | 7.0M |
 | [Lydia - SquidGame](https://youtube.com/@squidgame) | 166 | 28k | 898k |
 | [More Joe Hickson](https://youtube.com/@morehickson) | 327 | 2.1k | 510k |
 | [Mousie](https://youtube.com/@mousie) | 2.2k | 181k | 54M |
@@ -84,10 +84,10 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | --- | --- | --- | --- |
 | [Civilization](https://youtube.com/@yogsciv) | 1.5k | 274k | 119M |
 | [Battle Report - Games Night](https://youtube.com/@gamesnight) | 787 | 268k | 59M |
-| [GSPuuuv](https://youtube.com/@gspuuuv) | 28 | 25k | 812k |
+| [GSPuuuv](https://youtube.com/@gspuuuv) | 28 | 25k | 813k |
 | [High Rollers DnD](https://youtube.com/@highrollersdnd) | 671 | 216k | 61M |
 | [Lewis and Ben Save the World](https://youtube.com/@lewisandben) | 531 | 68k | 17M |
-| [Mystery Quest](https://youtube.com/@mystery_quest) | 332 | 107k | 18M |
+| [Mystery Quest](https://youtube.com/@mystery_quest) | 333 | 107k | 18M |
 | [Team Double Dragon](https://youtube.com/@doubledragon) | 756 | 238k | 66M |
 | [Today I Played](https://youtube.com/@tip_) | 118 | 41k | 2.6M |
 | [Tom dynamic-channel-data Ben](https://youtube.com/@tomben8737) | 12 | 18k | 683k |
@@ -111,9 +111,9 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [crumbs](https://youtube.com/@crumbs8) | 685 | 1.9k | 623k |
 | [Content Archive](https://youtube.com/@neeshy) | 406 | 5.6k | 4.9M |
 | [edgar alan chode](https://youtube.com/@edgaralanchode) | 13 | 376 | 69k |
-| [Harley Sonder](https://youtube.com/@harleysonder4341) | 40 | 4.7k | 809k |
+| [Harley Sonder](https://youtube.com/@harleysonder4341) | 40 | 4.7k | 810k |
 | [jomeo](https://youtube.com/@jomeo) | 61 | 2.0k | 1.3M |
-| [jslewis](https://youtube.com/@jslewis) | 33 | 2.2k | 484k |
+| [jslewis](https://youtube.com/@jslewis) | 33 | 2.2k | 485k |
 | [katherine](https://youtube.com/@specialk137) | 8 | 685 | 1.3M |
 | [Kalakakku](https://youtube.com/@kalakakku_) | 69 | 3.2k | 897k |
 | [Lewiiiiiiiis](https://youtube.com/@lewiiiiiiiis) | 1 | 31 | 23k |
@@ -142,7 +142,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [RosieMaybe](https://youtube.com/@rosiemaybe) | 61 | 2.1k | 325k |
 | [Rukart Bert](https://youtube.com/@rukartbert) | 132 | 102k | 32M |
 | [Scott Stutzman](https://youtube.com/@scottstutzmanlagoon) | 349 | 940 | 334k |
-| [Shononoki](https://youtube.com/@shononoki) | 12 | 844 | 139k |
+| [Shononoki](https://youtube.com/@shononoki) | 12 | 845 | 140k |
 | [The Occasional Clabon](https://youtube.com/@theoccasionalclabon) | 50 | 11k | 4.4M |
 | [Sofa's Edits](https://youtube.com/@thesofabearking) | 28 | 777 | 1.9M |
 | [TheMultiMechs](https://youtube.com/@themultimechs) | 132 | 2.6k | 725k |
