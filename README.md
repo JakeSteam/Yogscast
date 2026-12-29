@@ -49,7 +49,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [Joe Hickson](https://youtube.com/@joehickson) | 198 | 19k | 1.8M |
 | [YOGSCAST Kim](https://youtube.com/@yogscastkim) | 1.8k | 578k | 167M |
 | [Kirsty](https://youtube.com/@kirstyyt) | 356 | 2.5k | 78k |
-| [Lolipopgi](https://youtube.com/@lolipopgi) | 823 | 13k | 7.0M |
+| [Lolipopgi](https://youtube.com/@lolipopgi) | 826 | 13k | 7.0M |
 | [Lydia - SquidGame](https://youtube.com/@squidgame) | 166 | 28k | 898k |
 | [More Joe Hickson](https://youtube.com/@morehickson) | 327 | 2.1k | 510k |
 | [Mousie](https://youtube.com/@mousie) | 2.2k | 181k | 54M |
@@ -84,13 +84,13 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | --- | --- | --- | --- |
 | [Civilization](https://youtube.com/@yogsciv) | 1.5k | 274k | 119M |
 | [Battle Report - Games Night](https://youtube.com/@gamesnight) | 787 | 268k | 59M |
-| [GSPuuuv](https://youtube.com/@gspuuuv) | 28 | 25k | 816k |
+| [GSPuuuv](https://youtube.com/@gspuuuv) | 28 | 25k | 817k |
 | [High Rollers DnD](https://youtube.com/@highrollersdnd) | 671 | 216k | 61M |
 | [Lewis and Ben Save the World](https://youtube.com/@lewisandben) | 531 | 68k | 17M |
-| [Mystery Quest](https://youtube.com/@mystery_quest) | 333 | 107k | 18M |
+| [Mystery Quest](https://youtube.com/@mystery_quest) | 334 | 107k | 18M |
 | [Team Double Dragon](https://youtube.com/@doubledragon) | 756 | 238k | 66M |
 | [Today I Played](https://youtube.com/@tip_) | 118 | 41k | 2.6M |
-| [Tom dynamic-channel-data Ben](https://youtube.com/@tomben8737) | 12 | 18k | 683k |
+| [Tom dynamic-channel-data Ben](https://youtube.com/@tomben8737) | 12 | 18k | 684k |
 
 #### Podcasts
 
@@ -138,7 +138,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [Best of Sips (animated)](https://youtube.com/@bestofanimated) | 25 | 26k | 3.1M |
 | [Frenk](https://youtube.com/@thefrenkenator) | 8 | 408 | 45k |
 | [LeadAndPaper](https://youtube.com/@leadandpaper) | 19 | 19k | 3.8M |
-| [Madcat Productions](https://youtube.com/@caturdaycartoons) | 64 | 912 | 370k |
+| [Madcat Productions](https://youtube.com/@caturdaycartoons) | 64 | 911 | 370k |
 | [RosieMaybe](https://youtube.com/@rosiemaybe) | 61 | 2.1k | 326k |
 | [Rukart Bert](https://youtube.com/@rukartbert) | 132 | 102k | 32M |
 | [Scott Stutzman](https://youtube.com/@scottstutzmanlagoon) | 349 | 939 | 334k |
