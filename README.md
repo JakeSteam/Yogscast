@@ -35,7 +35,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [Duncan](https://youtube.com/@duncan) | 5.7k | 1.7M | 809M |
 | [Geestargames](https://youtube.com/@geestargames) | 365 | 4.3k | 1.2M |
 | [Hrry](https://youtube.com/@hrrybrry) | 3 | 12k | 5.9k |
-| [Hat Films](https://youtube.com/@hatfilms) | 6.1k | 846k | 585M |
+| [Hat Films](https://youtube.com/@hatfilms) | 6.1k | 846k | 586M |
 | [Hat Films Live](https://youtube.com/@hatfilmslive) | 134 | 6.6k | 60k |
 | [Hat Gaming](https://youtube.com/@hatfilmsgaming) | 1.1k | 136k | 45M |
 | [Honeydew Live](https://youtube.com/@honeydewlive) | 600 | 30k | 1.2M |
@@ -45,11 +45,11 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [InTheLittleWood Shorts](https://youtube.com/@inthelittleshorts) | 143 | 44k | 15M |
 | [iSorrowproductions](https://youtube.com/@isorrowproductions) | 1.2k | 861k | 563M |
 | [iSorrow](https://youtube.com/@ispuv) | 72 | 116k | 14M |
-| [ISP](https://youtube.com/@isp) | 137 | 329k | 43M |
+| [ISP](https://youtube.com/@isp) | 137 | 328k | 43M |
 | [Joe Hickson](https://youtube.com/@joehickson) | 198 | 19k | 1.8M |
 | [YOGSCAST Kim](https://youtube.com/@yogscastkim) | 1.8k | 578k | 167M |
 | [Kirsty](https://youtube.com/@kirstyyt) | 356 | 2.5k | 78k |
-| [Lolipopgi](https://youtube.com/@lolipopgi) | 828 | 13k | 7.1M |
+| [Lolipopgi](https://youtube.com/@lolipopgi) | 829 | 13k | 7.1M |
 | [Lydia - SquidGame](https://youtube.com/@squidgame) | 166 | 28k | 898k |
 | [More Joe Hickson](https://youtube.com/@morehickson) | 327 | 2.1k | 510k |
 | [Mousie](https://youtube.com/@mousie) | 2.2k | 181k | 54M |
@@ -63,14 +63,14 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [Rimmy Downunder](https://youtube.com/@rimmydownunder) | 1.5k | 585k | 241M |
 | [Rythian](https://youtube.com/@rythian) | 2.7k | 571k | 115M |
 | [Rythian II](https://youtube.com/@dxphoenix) | 72 | 1.5k | 331k |
-| [shadowatnoon](https://youtube.com/@shadowatnoon) | 278 | 931 | 37k |
+| [shadowatnoon](https://youtube.com/@shadowatnoon) | 278 | 932 | 37k |
 | [Mara Holmes](https://youtube.com/@maraholmesdm) | 20 | 52k | 3.2M |
 | [Sips](https://youtube.com/@sips) | 3.7k | 1.7M | 742M |
 | [Sips - Live!](https://youtube.com/@sipslive) | 5.3k | 211k | 116M |
 | [The Spiffing Brit](https://youtube.com/@thespiffingbrit) | 826 | 4.6M | 1.2B |
 | [Simon Lane](https://youtube.com/@simonlaneddhm) | 0 | 7.1k | 0 |
 | [Tabletop Weekly Archive](https://youtube.com/@sherlockhulmes) | 26 | 91k | 6.8M |
-| [Tom Bates](https://youtube.com/@tombates) | 156 | 791k | 263M |
+| [Tom Bates](https://youtube.com/@tombates) | 157 | 791k | 263M |
 | [Vadact](https://youtube.com/@vadact) | 2.2k | 1.4M | 352M |
 | [Wilsonator](https://youtube.com/@wilsonator) | 627 | 540k | 68M |
 | [xenophyte](https://youtube.com/@xenophyte) | 412 | 50k | 28M |
@@ -84,10 +84,10 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | --- | --- | --- | --- |
 | [Civilization](https://youtube.com/@yogsciv) | 1.5k | 274k | 119M |
 | [Battle Report - Games Night](https://youtube.com/@gamesnight) | 787 | 268k | 59M |
-| [GSPuuuv](https://youtube.com/@gspuuuv) | 28 | 25k | 818k |
+| [GSPuuuv](https://youtube.com/@gspuuuv) | 28 | 25k | 819k |
 | [High Rollers DnD](https://youtube.com/@highrollersdnd) | 671 | 216k | 61M |
 | [Lewis and Ben Save the World](https://youtube.com/@lewisandben) | 531 | 68k | 17M |
-| [Mystery Quest](https://youtube.com/@mystery_quest) | 336 | 107k | 18M |
+| [Mystery Quest](https://youtube.com/@mystery_quest) | 338 | 107k | 18M |
 | [Team Double Dragon](https://youtube.com/@doubledragon) | 756 | 238k | 66M |
 | [Today I Played](https://youtube.com/@tip_) | 118 | 41k | 2.6M |
 | [Tom dynamic-channel-data Ben](https://youtube.com/@tomben8737) | 12 | 18k | 684k |
@@ -99,8 +99,8 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [The Hat Chat Podcast](https://youtube.com/@hatchat) | 244 | 36k | 3.7M |
 | [Triforce!](https://youtube.com/@yogpod) | 585 | 142k | 40M |
 | [Vidiots](https://youtube.com/@vidiotsofficial) | 542 | 40k | 9.2M |
-| [Ye Olde Movie Podcast - YOMP](https://youtube.com/@yompcast) | 94 | 3.2k | 178k |
-| [Zero Degrees Podcast](https://youtube.com/@zerodegreespodcast) | 147 | 5.6k | 472k |
+| [Ye Olde Movie Podcast - YOMP](https://youtube.com/@yompcast) | 94 | 3.2k | 179k |
+| [Zero Degrees Podcast](https://youtube.com/@zerodegreespodcast) | 147 | 5.6k | 473k |
 
 #### Highlights / Clips / Compilations
 
@@ -115,7 +115,7 @@ It updates once a day (see [how it works](#how-it-works)), [add any missing chan
 | [jomeo](https://youtube.com/@jomeo) | 61 | 2.0k | 1.3M |
 | [jslewis](https://youtube.com/@jslewis) | 33 | 2.2k | 486k |
 | [katherine](https://youtube.com/@specialk137) | 8 | 685 | 1.3M |
-| [Kalakakku](https://youtube.com/@kalakakku_) | 69 | 3.2k | 899k |
+| [Kalakakku](https://youtube.com/@kalakakku_) | 69 | 3.2k | 900k |
 | [Lewiiiiiiiis](https://youtube.com/@lewiiiiiiiis) | 1 | 31 | 23k |
 | [Not Hat Films](https://youtube.com/@nothatfilms) | 90 | 4.6k | 1.8M |
 | [OscarFoxtrot](https://youtube.com/@oscarfoxtrot2657) | 363 | 119 | 347k |
